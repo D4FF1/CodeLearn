@@ -720,6 +720,7 @@
   }
 }
   </style>
+  <link rel="stylesheet" href="../assets/codelab.css">
 </head>
 <body>
 
@@ -1661,7 +1662,7 @@ window.<span class="function">addEventListener</span>(<span class="string">"clic
     }
     updatePreview();
   }
-  document.querySelectorAll(".try-container").forEach(initTryIt);
+  // .try-container widgets are initialized by assets/codelab.js (shared)
   // Update Tahun Copyright
 document.getElementById('currentYear').textContent = new Date().getFullYear();
 
@@ -1696,5 +1697,6 @@ form.addEventListener('submit', (e) => {
   }, 1000);
 });
 </script>
+  <script src="../assets/codelab.js"></script>
 </body>
 </html>
