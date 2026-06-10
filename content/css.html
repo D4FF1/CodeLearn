@@ -1238,6 +1238,7 @@
   }
 }
   </style>
+  <link rel="stylesheet" href="../assets/codelab.css">
 </head>
 <body>
   <!-- Loading Screen -->
@@ -2322,7 +2323,7 @@ p { color: blue; }
       }
       updatePreview();
     }
-    document.querySelectorAll(".try-container").forEach(initTryIt);
+    // .try-container widgets are initialized by assets/codelab.js (shared)
 
     // Update Tahun Copyright
 document.getElementById('currentYear').textContent = new Date().getFullYear();
@@ -2358,5 +2359,6 @@ form.addEventListener('submit', (e) => {
   }, 1000);
 });
   </script>
+  <script src="../assets/codelab.js"></script>
 </body>
 </html>
